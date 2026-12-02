@@ -1,2 +1,2 @@
 # port-database-application
-Port Database Application
+PostgreSQL database application for container-terminal operations, with SQL queries, stored procedures, and triggers.
